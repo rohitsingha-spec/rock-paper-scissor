@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rock Paper Scissor</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" type="image/x-icon" href="rps-favicon.ico" />
+  </head>
+  <body>
+    <header>
+      <h1 class="game-name">Rock Paper Scissor</h1>
+    </header>
+    <main>
+      <div class="type-container">
+        <p id="type-head">Choose Game Type</p>
+        <button class="gtype-btn" id="round-3">Best of 3</button>
+        <button class="gtype-btn" id="round-5">Best of 5</button>
+        <button class="gtype-btn" id="round-7">Best of 7</button>
+        <button class="gtype-btn" id="round-ul">unlimited &infin;</button>
+      </div>
+      <div class="game-container hide">
+        <div class="auto-display">
+          <div class="scroll-track">
+            <p id="auto-head">Best of 3 : Need 2 wins to win !</p>
+            <span class="clone-text" aria-hidden="true"
+              >Best of 3 : Need 2 wins to win !</span>
+          </div>
+        </div>
+
+        <div class="live-game-container">
+          <div class="live-game-box">
+            <p class="live-head">Your Choice</p>
+            <img class="live-choice" id="user-choice" src="rock.png" />
+            <p class="score" id="user-score">0</p>
+          </div>
+
+          <div class="round-display">
+            <span class="vs">v/s</span>
+            <span id="round-count">R-01</span>
+          </div>
+
+          <div class="live-game-box">
+            <p class="live-head">Opponent Choice</p>
+            <img class="live-choice" id="comp-choice" src="rock.png" />
+            <p class="score" id="comp-score">0</p>
+          </div>
+
+          <div class="congrats-overlay" id="congrats-screen">
+            <p id="winner-text">🎉Congratulations🎉 You Won the Match!</p>
+            <button id="play-again-btn">Play Again</button>
+          </div>
+        </div>
+
+        <div class="options">
+          <div class="indicator">
+            <p class="indicator-msg">Choose your move!</p>
+            <button class = "hide" id="next-btn">Next Round</button>
+          </div>
+
+          <div class="icon-container">
+            <button id="rock-btn" class="icon-btn"></button>
+            <button id="paper-btn" class="icon-btn"></button>
+            <button id="scissor-btn" class="icon-btn"></button>
+          </div>
+        </div>
+
+        <div class="action-btn-container">
+          <button id="reset" class="action-btn">Restart</button>
+          <button id="change-mode" class="action-btn">Change Mode</button>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <p class="footer-credit">
+        Developed by <span id="developer-name">@rohit-singha</span>
+      </p>
+    </footer>
+    <script src="app.js"></script>
+  </body>
+</html>
